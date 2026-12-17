@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Kryptecs Technology">
+  <rect width="64" height="64" rx="16" fill="#0B1A24"/>
+  <path d="M18 14h8.2v36H18V14Z" fill="#3EE0C5"/>
+  <path d="M30.4 32.2 46.8 14H56L38.2 32.6 56.4 50H47.2L30.4 32.2Z" fill="#F4F1EA"/>
+  <circle cx="46.6" cy="18.4" r="2.4" fill="#3EE0C5"/>
+  <circle cx="49.8" cy="46.2" r="2.4" fill="#3EE0C5"/>
+</svg>
